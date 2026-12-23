@@ -173,6 +173,8 @@ p { margin: 0 0 1em; }
 
 .notice { background: #fff; border: 1px solid var(--rule); border-left: 4px solid var(--lapis); padding: 1rem 1.2rem; border-radius: 4px; }
 
+.email-line { font-size: 1.3rem; font-weight: 700; }
+
 /* ------------------------------------------------------------ footer */
 .site-foot { background: var(--night); color: var(--on-night-muted); padding: 2.5rem 0; font-size: 1rem; }
 .site-foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem; align-items: center; }
