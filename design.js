@@ -260,7 +260,12 @@
   form.addEventListener('input', render);
   form.addEventListener('change', function (e) { if (e.target.name === 'product') refreshColours(); render(); });
   form.addEventListener('submit', function (e) { e.preventDefault(); });
-  orderBtn.addEventListener('click', function (e) { if (orderBtn.getAttribute('aria-disabled') === 'true') e.preventDefault(); });
+  orderBtn.addEventListener('click', function (e) {
+    if (orderBtn.getAttribute('aria-disabled') === 'true') { e.preventDefault(); return; }
+    // copy the code on the way to Etsy so it is ready to paste
+    if (navigator.clipboard && codeBox.value) navigator.clipboard.writeText(codeBox.value).catch(function () {});
+    warn.textContent = 'Your design code is copied. On Etsy, paste it into the personalization box.';
+  });
 
   document.getElementById('copy-btn').addEventListener('click', function () {
     var btn = this;
