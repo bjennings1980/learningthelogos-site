@@ -52,14 +52,14 @@ p { margin: 0 0 1em; }
 .site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.5rem; }
 .brand { display: flex; align-items: center; gap: 0.6rem; color: var(--on-night); text-decoration: none; font-size: 1.45rem; font-weight: 700; }
 .brand img { width: 30px; }
-.nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.6rem; align-items: center; }
+.nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 1.3rem; align-items: center; }
 .nav a { color: var(--on-night); text-decoration: none; font-size: 1.05rem; padding: 0.25rem 0; border-bottom: 2px solid transparent; }
 .nav a:hover, .nav a[aria-current="page"] { border-bottom-color: var(--ember); }
 .nav .give { border: 1.5px solid var(--ember); border-radius: 999px; padding: 0.3rem 1rem; }
 .nav .give:hover, .nav .give[aria-current="page"] { background: var(--ember); border-bottom-color: var(--ember); }
 .menu-btn { display: none; background: none; border: 1.5px solid var(--on-night-muted); color: var(--on-night); font: inherit; font-size: 1rem; border-radius: 6px; padding: 0.3rem 0.8rem; cursor: pointer; }
 
-@media (max-width: 760px) {
+@media (max-width: 900px) {
   .menu-btn { display: block; }
   .nav { display: none; position: absolute; left: 0; right: 0; top: 4.5rem; background: var(--night); padding: 0.5rem 1.5rem 1.5rem; z-index: 5; border-top: 1px solid var(--night-2); }
   .nav.open { display: block; }
@@ -179,6 +179,15 @@ p { margin: 0 0 1em; }
 .qr img { width: 160px; border: 1px solid var(--rule); border-radius: 6px; image-rendering: pixelated; }
 .qr figcaption { color: var(--muted); max-width: 16rem; font-size: 1rem; }
 @media (max-width: 760px) { .qr { display: none; } }   /* a phone can't scan its own screen */
+
+/* shop */
+.products { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 2rem; margin: 2.5rem 0 1.5rem; }
+.product { margin: 0; }
+.product-link { color: inherit; text-decoration: none; }
+.product-link:hover h3 { color: var(--lapis); text-decoration: underline; }
+.product img { width: 100%; aspect-ratio: 1; object-fit: contain; background: #fff; border: 1px solid var(--rule); border-radius: 8px; }
+.product h3 { margin: 0.8rem 0 0.2rem; }
+.product p { margin: 0; color: var(--muted); font-size: 1.05rem; }
 
 /* ------------------------------------------------------------ footer */
 .site-foot { background: var(--night); color: var(--on-night-muted); padding: 2.5rem 0; font-size: 1rem; }
