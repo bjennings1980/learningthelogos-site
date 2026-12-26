@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design Your Own | Learning λόγος</title>
+<meta name="description" content="Design your own Koine Greek shirt, hoodie, mug or cap, with a Greek keyboard and a live preview.">
+<link rel="canonical" href="https://learningthelogos.com/design.html">
+<meta property="og:title" content="Design Your Own | Learning λόγος">
+<meta property="og:description" content="Design your own Koine Greek shirt, hoodie, mug or cap, with a Greek keyboard and a live preview.">
+<meta property="og:image" content="https://learningthelogos.com/images/share.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E1A33">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<link rel="preload" href="fonts/GentiumPlus-Regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="images/flame_96.png" alt="" width="30" height="32">Learning λόγος</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main"><ul><li><a href="app.html">The App</a></li><li><a href="resources.html">Study Resources</a></li><li><a href="missions.html">Missions</a></li><li><a href="support.html">Support</a></li><li><a href="shop.html" class="give">Merchandise</a></li><li><a href="donate.html" class="give">Donate</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap"><h1>Design your own</h1><p>Put your own Greek on a shirt, hoodie, mug or cap.</p></div></section>
+<section class="section">
+  <div class="wrap designer" id="designer" data-shop="https://learninglogos.etsy.com" data-flame="images/flame_480.png" data-listings='{&quot;tee&quot;: &quot;&quot;, &quot;hoodie&quot;: &quot;&quot;, &quot;mug&quot;: &quot;&quot;, &quot;cap&quot;: &quot;&quot;}'>
+    <div class="design-preview">
+      <canvas id="preview" width="1200" height="800" role="img" aria-label="Preview"></canvas>
+      <button type="button" class="btn" id="save-btn">Save picture</button>
+    </div>
+    <form id="design-form" class="design-form" autocomplete="off">
+      <fieldset>
+        <legend>Product</legend>
+        <div class="choices">
+          <label><input type="radio" name="product" value="tee" checked> T-shirt</label>
+          <label><input type="radio" name="product" value="hoodie"> Hoodie</label>
+          <label><input type="radio" name="product" value="mug"> Mug</label>
+          <label><input type="radio" name="product" value="cap"> Cap</label>
+        </div>
+        <p class="hint">Shirts and hoodies have a small flame on the front and your design large on the back. Mugs show it on both sides.</p>
+      </fieldset>
+      <fieldset>
+        <legend>Colour</legend>
+        <div class="choices" id="colour-options"></div>
+      </fieldset>
+
+      <label class="field-label" for="main">Main text</label>
+      <textarea id="main" name="main" rows="2" lang="grc" maxlength="80">χάρις ὑμῖν καὶ εἰρήνη</textarea>
+      <p class="hint" id="cap-note" hidden>Caps are embroidered, so they take one short line (up to 14 letters).</p>
+
+      <div class="greek-keys" id="greek-keys" aria-label="Greek keyboard">
+        <p class="hint">Greek keyboard: tap a letter, then tap a breathing mark or accent to add it to that letter.</p>
+        <div class="gk-row"><button type="button" class="gk-letter" data-l="ς">ς</button><button type="button" class="gk-letter" data-l="ε">ε</button><button type="button" class="gk-letter" data-l="ρ">ρ</button><button type="button" class="gk-letter" data-l="τ">τ</button><button type="button" class="gk-letter" data-l="υ">υ</button><button type="button" class="gk-letter" data-l="θ">θ</button><button type="button" class="gk-letter" data-l="ι">ι</button><button type="button" class="gk-letter" data-l="ο">ο</button><button type="button" class="gk-letter" data-l="π">π</button></div><div class="gk-row"><button type="button" class="gk-letter" data-l="α">α</button><button type="button" class="gk-letter" data-l="σ">σ</button><button type="button" class="gk-letter" data-l="δ">δ</button><button type="button" class="gk-letter" data-l="φ">φ</button><button type="button" class="gk-letter" data-l="γ">γ</button><button type="button" class="gk-letter" data-l="η">η</button><button type="button" class="gk-letter" data-l="ξ">ξ</button><button type="button" class="gk-letter" data-l="κ">κ</button><button type="button" class="gk-letter" data-l="λ">λ</button></div><div class="gk-row"><button type="button" class="gk-letter" data-l="ζ">ζ</button><button type="button" class="gk-letter" data-l="χ">χ</button><button type="button" class="gk-letter" data-l="ψ">ψ</button><button type="button" class="gk-letter" data-l="ω">ω</button><button type="button" class="gk-letter" data-l="β">β</button><button type="button" class="gk-letter" data-l="ν">ν</button><button type="button" class="gk-letter" data-l="μ">μ</button></div><div class="gk-row"><button type="button" class="gk-mark" data-m="̓" aria-label="Smooth breathing" title="Smooth breathing">᾽</button><button type="button" class="gk-mark" data-m="̔" aria-label="Rough breathing" title="Rough breathing">῾</button><button type="button" class="gk-mark" data-m="́" aria-label="Acute accent" title="Acute accent">´</button><button type="button" class="gk-mark" data-m="̀" aria-label="Grave accent" title="Grave accent">`</button><button type="button" class="gk-mark" data-m="͂" aria-label="Circumflex" title="Circumflex">῀</button><button type="button" class="gk-mark" data-m="ͅ" aria-label="Iota subscript" title="Iota subscript">ͺ</button><button type="button" class="gk-mark" data-m="̈" aria-label="Diaeresis" title="Diaeresis">¨</button></div><div class="gk-row"><button type="button" id="gk-shift" aria-pressed="false">Capital</button><button type="button" id="gk-space" class="gk-wide">space</button><button type="button" id="gk-back" aria-label="Delete">⌫</button></div>
+      </div>
+
+      <div id="extra-lines">
+        <label class="field-label" for="second">Second line <span class="opt">(optional)</span></label>
+        <input id="second" name="second" type="text" maxlength="80" value="Grace to you and peace">
+        <label class="field-label" for="ref">Reference <span class="opt">(optional)</span></label>
+        <input id="ref" name="ref" type="text" maxlength="40" value="Romans 1:7">
+      </div>
+
+      <fieldset id="layout-group">
+        <legend>Layout</legend>
+        <div class="choices">
+          <label><input type="radio" name="layout" value="stack" checked> Words</label>
+          <label><input type="radio" name="layout" value="flame"> With the flame</label>
+          <label><input type="radio" name="layout" value="word"> One big word</label>
+        </div>
+      </fieldset>
+
+      <p class="warn" id="design-warn" role="status"></p>
+
+      <div class="order-box">
+        <h2>Order it</h2>
+        <ol>
+          <li>Copy your design code.</li>
+          <li>Open the matching listing on Etsy, choose your size, and paste the code into the personalization box.</li>
+        </ol>
+        <label class="field-label" for="design-code">Your design code</label>
+        <textarea id="design-code" rows="3" readonly></textarea>
+        <div class="btns">
+          <button type="button" class="btn primary" id="copy-btn">Copy design code</button>
+          <a class="btn ember" id="order-btn" href="https://learninglogos.etsy.com">Order on Etsy</a>
+        </div>
+        <p class="btn-note">We check every design by hand before it is printed, and will message you on Etsy if anything needs a second look.</p>
+      </div>
+    </form>
+  </div>
+</section>
+<script src="design.js"></script>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-main">
+      <span>© 2026 Broot Inc. Learning λόγος</span>
+      <p class="foot-verse">The word of God is alive! <cite>Hebrews 4:12</cite></p>
+      <p class="foot-verse">Thy word is a lamp unto my feet, and a light unto my path. <cite>Psalm 119:105</cite></p>
+    </div>
+    <ul>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="privacy.html">Privacy policy</a></li>
+      <li><a href="mailto:info@learningthelogos.com">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
